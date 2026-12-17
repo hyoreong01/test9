@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <link rel="icon" type="img/png" href="images/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOSHIDA YUNI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="font.css">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="YOSHIDA YUNI">
+    <meta property="og:description" content="요시다유니에 대하여.">
+    <meta property="og:image" content="images/og.png">
+    <!-- <meta property="og:url" content="https://example.com"> -->
+</head>
+<body>
+
+    <!-- 헤더 -->
+    <header>
+        <nav>
+            <a href="#link0" class="logo">YUNI YOUSHIDA</a>
+            <ul>
+                <li><a href="#link1">ABOUT</a></li>
+                <li><a href="#link1-2">WORKS</a></li>
+                <li><a href="#link2">STYLE</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- 섹션 시작 -->
+    <section>
+    <!-- 콘텐츠0 : 메인이미지 -->
+        <div class="cont0" id="link0">
+            <ul>
+                <li class="s1"></li>
+            </ul>
+            <div class="wrap">
+                <h1 class="tit01">YOSHIDA<br>YUNI</h1>
+                <div class="tit02">THE ART OF<br>THE UNEXPECTED</div>
+                <div class="line"></div>
+            </div>
+        </div>
+
+    <!-- 콘텐츠1 : 요시다 유니 소개와 대표 작품 -->
+        <div class="cont1">
+            <div class="who" id="link1">
+                <img src="images/2-1.png" alt="요시다 유니">
+                <div class="who-text">
+                    <h2>WHO IS<br>YOSHIDA YUNI?</h2>
+                    <p>吉田ユニ、彼女は何者なのか</p>
+                    <a href="#">VIEW MORE </a>
+                </div>
+            </div>
+            <div class="works" id="link1-2">
+                <div class="works-head">
+                    <span>01 / 04 </span>
+                    <h2>SELECTED WORKS</h2>
+                </div>
+                <ul class="works-list">
+                    <li>
+                        <img src="images/2-2.png" alt="PLAYING CARDS">
+                        <p> PLAYING CARDS (2023)</p>
+                    </li>
+                    <li>
+                        <img src="images/2-3.png" alt="LAYERED">
+                        <p>LAYERED  (2018)</p>
+                    </li>
+                    <li>
+                        <img src="images/2-4.png" alt="FRUIT JEWELS">
+                        <p>FRUIT JEWELS (2018)</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    <!-- 콘텐츠2 : 비주얼 랭귀지 -->
+        <div class="cont2" id="link2">
+            <h2>VISUAL LANGUAGE</h2>
+            <ul class="lang-list">
+                <li>
+                    <img src="images/3-1.png" alt="REINTERPRETATION">
+                    <h3>1. REINTERPRETATION</h3>
+                    <p>익숙한 사물의 새로운 해석<br>身近なものの再解釈</p>
+                </li>
+                <li>
+                    <img src="images/3-2.png" alt="COMPOSITION">
+                    <h3>2. COMPOSITION</h3>
+                    <p>섬세한 조형물 배치와 조형적 구성<br>繊細な造形物の配置と造形的な構成</p>
+                </li>
+                <li>
+                    <img src="images/3-3.png" alt="ILLUSION">
+                    <h3>3. ILLUSION</h3>
+                    <p>예상치 못한 시각적 반전<br>予想外の視覚的などんでん返し</p>
+                </li>
+            </ul>
+            <div class="quote">
+                "A sense of realism and warmth conveyed because it truly exists."<br>
+                "실제로 존재하기에 전달되는 리얼함과 온기"
+            </div>
+        </div>
+
+    <!-- 콘텐츠3 : 전시 정보 -->
+        <div class="cont3">
+            <h2>EXHIBITION</h2>
+            <div class="exhibition-main">
+                <img src="images/4-1.png" alt="FACE TO FACE 포스터">
+                <div class="info">
+                    <h3>FACE TO FACE OSAKA</h3>
+                    <p class="date">2026.12.12 (SAT) ~ 2027.01.11 (MON)</p>
+                    <hr>
+                    <h3>VS.</h3>
+                    <p>GRAND GREEN OSAKA<br>7MIN WALK FROM JR OSAKA ST</p>
+                    <a href="#">VIEW DETAILS </a>
+                </div>
+            </div>
+            <h4>FACE TO FACE TOUR</h4>
+            <ul class="tour">
+                <li>
+                    <b>TOKYO</b>
+                    <span>2026. 4. 29 ~ 5. 28</span>
+                </li>
+                <li>
+                    <b>SEOUL.DDP</b>
+                    <span>2026. 5. 7 ~ 6. 7</span>
+                </li>
+                <li>
+                    <b>OSAKA,VS</b>
+                    <span>2026. 12. 12 ~ 2027. 01. 11</span>
+                </li>
+            </ul>
+            <h4 class="back-title">BACK EXHIBITION</h4>
+            <div class="back">2023 | YOSHIDA YUNI: Alchemy | SEOUL, SEOUL MUSEUM OF ART SEOKPAJEONG</div>
+        </div>
+    </section>
+
+    <!-- 메인이미지의 세로방향 트랜지션 적용 스크립트 -->
+    <script>
+    let i = 0;
+    const slideList = document.querySelector('.cont0 ul');
+    const total = slideList.children.length;
+
+    function slide() {
+        i = (i + 1) % total;
+        slideList.style.marginTop = (-document.querySelector('.cont0').offsetHeight * i) + 'px';
+    }
+    setInterval(slide, 5000);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+*{margin: 0;padding: 0;box-sizing: border-box;text-decoration: none;list-style-type: none;scroll-behavior: smooth;}
+body{font-family: 'Pretendard', sans-serif;max-width: 1440px;margin: auto;background: #000;color: #ffffff;}
+a{color: #ffffff;}
+img{display: block;}
+
+/* 헤더 */
+header{width: 100%;left: 0;height: 81px;background: rgba(0,0,0,0.5);position: fixed;z-index: 1;}
+nav{max-width: 1440px;margin: auto;height: 100%;padding: 0 40px;display: flex;justify-content: space-between;align-items: center;}
+nav .logo{font-size: 32px;font-weight: bold;letter-spacing: 8px;}
+nav ul{display: flex;}
+nav ul li{margin-left: 30px;}
+nav ul li a{font-size: 22px;transition: 0.3s;}
+nav ul li a:hover{color: #ff5b5b;text-shadow: 0px 0px 6px #ffffff;transition: 0.3s;}
+
+/* 콘텐츠0 : 메인이미지 */
+.cont0{width: 100%;height: 902px;position: relative;overflow: hidden;}
+.cont0 ul{width: 100%;top: 0;position: absolute;transition: 2s;}
+.cont0 ul li{width: 100%;height: 902px;background-size: cover;background-position: center;}
+.cont0 ul li.s1{background-image: url(images/1.png);}
+.cont0 .wrap{position: absolute;left: 46px;top: 213px;}
+.cont0 .tit01{font-size: 140px;line-height: 1.1;letter-spacing: 20px;}
+.cont0 .tit02{margin-top: 10px;font-size: 32px;line-height: 1.4;letter-spacing: 8px;}
+.cont0 .line{width: 60px;height: 4px;margin-top: 26px;background: #ffffff;}
+
+/* 콘텐츠1 : 요시다 유니 소개와 대표 작품 */
+.cont1{height: 912px;padding: 45px 38px 0;background: #111111;}
+.who{position: relative;}
+.who img{width: 100%;opacity: 0.5;}
+.who-text{position: absolute;top: 0;left: 25px;}
+.who-text h2{font-size: 76px;line-height: 1.3;}
+.who-text p{margin: 28px 0 32px;font-size: 24px;}
+.who-text a{font-size: 22px;}
+
+.works-head{display: flex;justify-content: space-between;align-items: flex-end;margin: 24px 0 28px;}
+.works-head h2{font-size: 44px;line-height: 1.1;}
+.works-head span{font-size: 16px;}
+.works-list{display: flex;justify-content: space-between;}
+.works-list li{width: 420px;}
+.works-list li img{width: 100%;}
+.works-list li p{margin-top: 12px;font-size: 15px;font-weight: bold;}
+
+/* 콘텐츠2 : 비주얼 랭귀지 */
+.cont2{height: 901px;padding-top: 70px;background: url(images/3.png) center / cover no-repeat fixed;}
+.cont2 h2{margin: 0 0 75px 65px;font-size: 75px;line-height: 1.2;}
+.lang-list{display: flex;}
+.lang-list li{width: 33.33%;padding-left: 65px;}
+.lang-list li:not(:last-child){border-right: 1px solid #555555;}
+.lang-list li img{width: 320px;}
+.lang-list li h3{margin: 25px 0 8px;font-size: 30px;}
+.lang-list li p{font-size: 18px;line-height: 1.5;}
+.quote{margin-top: 65px;text-align: center;font-size: 41px;line-height: 1.5;}
+
+/* 콘텐츠3 : 전시 정보 */
+.cont3{height: 918px;padding: 75px 78px 0;background: url(images/4.png) center / cover no-repeat fixed;}
+.cont3 h2{margin-bottom: 20px;font-size: 74px;line-height: 1.2;}
+.exhibition-main{display: flex;gap: 75px;}
+.exhibition-main img{width: 424px;}
+.info{width: 776px;height: 393px;padding-top: 10px;display: flex;flex-direction: column;}
+.info h3{font-size: 46px;line-height: 1.2;}
+.info p{font-size: 22px;line-height: 1.4;}
+.info .date{margin: 8px 0 20px;font-weight: bold;}
+.info hr{margin-bottom: 20px;border: 0;border-top: 1px solid #666666;}
+.info a{margin-top: auto;font-size: 30px;}
+
+.cont3 h4{margin-top: 40px;font-size: 30px;font-weight: normal;color: #aaaaaa;}
+.tour{margin-top: 16px;display: flex;border-top: 2px solid #666666;}
+.tour li{width: 470px;flex: none;}
+.tour li:last-child{width: auto;}
+.tour li::before{content: "";width: 14px;height: 14px;margin: -8px 0 8px;border-radius: 50%;background: #cccccc;display: block;}
+.tour li b{font-size: 20px;display: block;}
+.tour li span{font-size: 16px;color: #aaaaaa;}
+.cont3 h4.back-title{margin-top: 30px;}
+.back{margin-top: 20px;font-size: 18px;color: #aaaaaa;}
